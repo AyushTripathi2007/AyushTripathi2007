@@ -20,7 +20,7 @@
 
 ## 📫 Connect With Me
 - LinkedIn:https://www.linkedin.com/in/ayush-tripathi-bb89b3400/
-- GitHub:(https://github.com/AyushTripathi2007
+- GitHub:https://github.com/AyushTripathi2007
 
 <!--
 **AyushTripathi2007/AyushTripathi2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
