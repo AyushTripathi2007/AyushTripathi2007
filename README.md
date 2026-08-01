@@ -5,7 +5,6 @@
 
 ## 🚀 About Me
 - Currently exploring C#, C++, Python and Unity
-- Interested in Game Development and Software Engineering
 - Building projects to improve my programming skills
 
 ## 🛠️ Skills
